@@ -1,0 +1,9 @@
+.env
+__pycache__/
+pip-cache/
+.env
+.env.*.local
+server_data/
+server_images/
+VizLint/node_modules/
+src/omni_parser/weights/

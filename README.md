@@ -1,4 +1,4 @@
-# VizLint - UI Bug Detector
+# VizLint - A Web UI Bug Detector Tool
 
 A two-part application for visual UI bug analysis:
 - Web frontend (Next.js) for uploading screenshots, annotating (boxes, segments, masks, text), selecting a model, and triggering analysis.

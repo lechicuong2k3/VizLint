@@ -64,7 +64,7 @@ Keep backend at `http://localhost:8001` (frontend fetch base). Change URLs in fr
 
   - Annotate (boxes, segments, masks with opacity, text):
 
-    ![Annotated example](demo_images/annotation.png)
+    ![Annotated example](images/annotation.png)
 
 - Enter a prompt and optional ground truth. Choose model: `GPT-4o`, `Claude 3.7 Sonnet`, or `InternVL-2.5`. Click “Analyze Image”.
   - Shows analysis; with ground truth, returns Correct/Incorrect.
@@ -74,19 +74,19 @@ Keep backend at `http://localhost:8001` (frontend fetch base). Change URLs in fr
 
   1) Generate UI Description — summarize main functionality/components.
 
-     ![Step 1](demo_images/step1.png)
+     ![Step 1](images/step1.png)
 
   2) Generate Hypotheses — propose functional inconsistencies with sections (Correct Behavior, Possible Bug, Components to Check).
 
-     ![Step 2](demo_images/step2.png)
+     ![Step 2](images/step2.png)
 
   3) Localization — produce heatmaps and boxes over likely components; view labeled components.
 
-     ![Step 3](demo_images/step3.png)
+     ![Step 3](images/step3.png)
 
   4) Verification — verify hypotheses with annotated images and output a concise bug report.
 
-     ![Step 4](demo_images/step4.png)
+     ![Step 4](images/step4.png)
 
 You can also load a saved analysis by its `analysis_id` from the home page.
 - Each run creates `server_data/{analysis_id}` with `original_image.png`, `response.txt`, generated heatmaps/boxes, and (after the pipeline) `complete_analysis.json`.
